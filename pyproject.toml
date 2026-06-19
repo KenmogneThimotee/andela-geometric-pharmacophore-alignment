@@ -1,0 +1,16 @@
+[project]
+name = "geometric-pharmacophore-alignment"
+version = "0.1.0"
+description = "Cross-docking of small molecules into protein pockets defined by pharmacophore interaction sites and exclusion spheres"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "rdkit>=2026.3.3",
+    "numpy>=2.0",
+    "scipy>=1.11",
+]
+
+[dependency-groups]
+dev = [
+    "pytest>=8.0",
+]
